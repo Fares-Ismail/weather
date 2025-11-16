@@ -1,0 +1,206 @@
+
+:root{
+    --main-font:  sans-serif;
+    --main-color: #262936;
+    --second-color: #009AD8;
+    --body-color: #1E202B;
+}
+body{
+    font-family: var(--main-font);
+    background-color: var(--body-color);
+}
+
+/** Navbar  */
+.navbar{
+    background-color: var(--body-color);
+}
+h1{
+    font-size: 1rem;
+    font-weight: 700;
+}
+small{
+    font-size: .625rem;
+    font-weight: 300;
+    display: block;
+    color: #bfc1c8;
+}
+.navbar-nav .nav-link.active{
+    color: var(--second-color);
+    font-size: .875rem;
+    padding-block: 5px;
+
+}
+.nav-link{
+    color: white;
+    font-size: .875rem;
+    border: .125rem solid transparent;
+    border-radius: 1.875rem;
+    padding-block: 5px;
+}
+.nav-link:hover{
+    color: var(--second-color);
+}
+.nav-link:focus{
+    color: white;
+}
+nav span i{
+    color: white;
+}
+.navbar-toggler{
+    border-radius: 2.5rem;
+    padding: 1.25rem;
+    border-color: transparent;
+}
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+.navbar-toggler:hover{
+    border-color: var(--second-color);
+    border-radius: 2.5rem;
+    padding: 1.25rem;
+}
+.navbar-toggler:hover i{
+    color: var(--second-color);
+}
+
+.active {
+    border-color: #009ad8;
+  color: #009ad8;
+}
+
+.nav-link:hover {
+    border-color: #009ad8;
+  color: #009ad8;
+}
+
+/** home */
+#home {
+  padding-block: 4.375rem;
+  background: 
+    url(../imgs/banner.png) no-repeat center top,
+    #1E202B;  
+  background-size:cover 20%;
+  background-repeat: no-repeat;
+  background-position: top center;
+}
+#home form{
+    margin-bottom: 4.375rem;
+}
+.form-control{
+    padding: 20px 50px 20px 20px;
+    background-color: var(--body-color);
+    color: white;
+    border-radius: 30px;
+    border: none;
+}
+.form-control:focus{
+    background-color: var(--body-color);
+    color: white;
+    box-shadow: none;
+}
+.form-control::placeholder{
+    color: #757575;
+    font-size: 14px;
+}
+button{
+    padding: 0px 40px;
+    border-radius: 30px;
+    color: white;
+    background-color: var(--second-color);
+    border: none;
+    top: .3125rem;
+    right: .3125rem;
+    bottom: .3125rem;
+    font-size: .875rem;
+}
+
+/** card */
+.card{
+    background-color: #323544;
+}
+.col-lg-4:nth-child(2) .card {
+  background-color: var(--main-color);
+}
+.card-body{
+    padding: 30px 20px;
+}
+.col-lg-4:nth-child(2) .card-header {
+  background-color: #222530;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+.col-lg-4:nth-child(1) .card-header {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.col-lg-4:nth-child(3) .card-header {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+.card-header{
+    background-color: #2d303d;
+    border-bottom: none;
+}
+.card-title{
+    color: rgb(191, 193, 200);
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+.card span{
+    font-size: .875rem;
+    color: rgb(191, 193, 200);
+    display: block;
+}
+.weather-state span{
+    color: var(--second-color);
+}
+.weather-degree span{
+    color: white;
+    font-size: 5.625rem;
+    font-weight: 700;
+}
+.weather-degree-next span:first-child{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.weather-degree-next span:last-child{
+    font-weight: 1rem;
+    font-family: 300;
+    color: rgb(191, 193, 200);
+}
+
+
+/** footer  */
+footer{
+    background-color: #262936;
+}
+.footer-icon span{
+    width: 40px;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+footer p{
+    color: rgb(191, 193, 200);
+    font-size: .875rem;
+    font-weight: 300;
+    font-family: var(--main-font);
+}
+footer i{
+    color: var(--second-color);
+    transition: all 0.3s;
+}
+footer form{
+    margin-bottom: 1.875rem;
+}
+footer span{
+    transition: all 0.3s;
+}
+footer span:hover{
+    background-color: var(--second-color);
+}
+footer span:hover i{
+    color: white;
+}

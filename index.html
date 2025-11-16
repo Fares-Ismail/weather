@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/styles/fontawesome-free-7.0.1-web/fontawesome-free-7.0.1-web/css/all.css" />
+    <link rel="stylesheet" href="./assets/styles/bootstrap.min.css" />
+    <link rel="stylesheet" href="./assets/styles/main.css" />
+    <title>Weather</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg py-5">
+      <div class="container">
+        <a class="navbar-brand d-flex column-gap-3" href="#">
+          <img src="./assets/imgs/logo@2x.png" alt="logo" class="d-block" />
+          <d class="d-flex column-gap-1" iv>
+            <h1 class="text-white">Weather</h1>
+            <small>tagline goes here</small>
+          </d>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span><i class="fa-solid fa-bars"></i></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-lg-auto mb-2 mb-lg-0">
+            <li class="nav-item m-auto me-lg-3 w-100 text-center">
+              <a class="nav-link active px-4" aria-current="page" href="#"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item m-auto me-lg-3">
+              <a class="nav-link px-4" href="#">News</a>
+            </li>
+            <li class="nav-item m-auto me-lg-3 text-nowrap">
+              <a class="nav-link px-4" href="#">Live cameras</a>
+            </li>
+            <li class="nav-item m-auto me-lg-3">
+              <a class="nav-link px-4" href="#">Photos</a>
+            </li>
+            <li class="nav-item m-auto border-0">
+              <a class="nav-link px-4" href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home">
+      <div class="container">
+        <form class="position-relative">
+          <input
+            type="search"
+            placeholder="Find your location..."
+            id="inputSearch"
+            class="form-control"
+            aria-describedby="passwordHelpBlock"
+          />
+          <button id="inputBtn" class="position-absolute">Find</button>
+        </form>
+        <div id="row" class="row"></div>
+      </div>
+    </section>
+    <footer class="py-5">
+      <div class="container">
+        <div>
+          <div class="row">
+            <div class="col-lg-8">
+              <form class="position-relative">
+                <input
+                  type="email"
+                  placeholder="Enter your email to subscribe..."
+                  class="form-control"
+                  aria-describedby="passwordHelpBlock"
+                />
+                <button class="position-absolute px-4">Subscribe</button>
+              </form>
+            </div>
+            <div class="col-lg-4">
+              <div
+                class="footer-icon d-flex justify-content-lg-center column-gap-1 mb-4"
+              >
+                <span
+                  class="rounded-circle d-flex justify-content-center align-items-center"
+                >
+                  <a href=""><i class="fa-brands fa-facebook-f fa-lg"></i></a>
+                </span>
+                <span
+                  class="rounded-circle d-flex justify-content-center align-items-center"
+                >
+                  <a href=""><i class="fa-brands fa-twitter fa-lg"></i></a>
+                </span>
+                <span
+                  class="rounded-circle d-flex justify-content-center align-items-center"
+                >
+                  <a href=""
+                    ><i class="fa-brands fa-google-plus-g fa-lg"></i
+                  ></a>
+                </span>
+                <span
+                  class="rounded-circle d-flex justify-content-center align-items-center"
+                >
+                  <a href=""><i class="fa-brands fa-pinterest fa-lg"></i></a>
+                </span>
+              </div>
+            </div>
+          </div>
+          <p>
+            Copyright 2014 Company name. Designed by Themezy. All rights
+            reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="./assets/scripts/bootstrap.bundle.min.js"></script>
+    <script src="./assets/scripts/main.js"></script>
+  </body>
+</html>
